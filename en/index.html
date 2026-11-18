@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Secret of the 7 Principles — what these texts really are</title>
+<meta name="description" content="The secret behind the 7 principles of AI agent management: it isn't new theory. It's people management with a new name — and it's what coding agent users already do every day.">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/7pa-segredo/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/7pa-segredo/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/7pa-segredo/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    color-scheme:light;
+  }
+  body.light .hero .glow{opacity:.5}
+  body.light nav{background:rgba(246,247,249,.85)}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--amb);text-decoration:none}
+  code{font-family:"JetBrains Mono",monospace;font-size:.86em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .4em}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+  .mut{color:var(--mut)} .amb{color:var(--amb)}
+  .chip{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
+  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
+  nav .sep{color:var(--mut);opacity:.45}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+  nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.9rem}
+  nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
+  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  @media(max-width:900px){nav .links a.sec{display:none}}
+  @media(max-width:560px){nav .brand .nm{display:none} nav .links .btn{display:none}}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(226,162,59,.22),transparent 70%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:70px 22px}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.3rem);font-weight:800;letter-spacing:-.025em}
+  .hero p.lead{font-size:1.15rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:42ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .hero figure img{width:100%;display:block}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:44px 22px}}
+  section{padding:62px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:68ch}
+  .rev{font-family:Sora;font-weight:800;font-size:.8rem;letter-spacing:.12em;color:var(--bg);background:var(--amb);display:inline-block;padding:.25em .7em;border-radius:6px;margin-bottom:.9em}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g3{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.g2,.g3{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:1.05rem;margin-bottom:.4em}
+  .card p{color:var(--mut);font-size:.92rem;margin:0}
+  .card .tag{font-family:Sora;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amb);margin-bottom:.4em;display:block}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 26px}
+  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+  .tbl{width:100%;border-collapse:collapse;font-size:.93rem}
+  .tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  .tbl th{font-family:Sora;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--amb);font-weight:600}
+  .tbl td:first-child{font-family:Sora;font-weight:600;white-space:nowrap}
+  .tbl td{color:var(--mut)} .tbl td b{color:var(--txt)}
+  .tblw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px}
+  @media(max-width:640px){.tbl td:first-child{white-space:normal}}
+  .big{font-family:Sora;font-size:clamp(1.3rem,3.2vw,1.9rem);font-weight:800;line-height:1.3;max-width:34ch}
+  .note{margin-top:20px;padding:14px 16px;border-left:3px solid var(--amb);background:var(--bg2);border-radius:0 10px 10px 0;color:var(--mut);font-size:.92rem}
+  .note b{color:var(--txt)}
+  ul.chk{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  ul.chk li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 42px;position:relative;color:var(--mut);font-size:.93rem}
+  ul.chk li::before{content:"?";position:absolute;left:14px;top:11px;width:20px;height:20px;border-radius:6px;background:rgba(226,162,59,.16);color:var(--amb);font-family:Sora;font-weight:800;font-size:.8rem;display:flex;align-items:center;justify-content:center}
+  ul.chk li b{color:var(--txt)}
+  .final{text-align:center}
+  .final .big{margin:0 auto 1em}
+  .final .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">🔓 <span class="nm">The Secret of the 7</span></a>
+  <span class="sep">|</span>
+  <span class="clubpro">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <div class="links">
+    <a class="sec" href="#camadas">3 layers</a>
+    <a class="sec" href="#gente">People management</a>
+    <a class="sec" href="#codigo">Coding agents</a>
+    <a class="sec" href="#gargalo">The bottleneck</a>
+    <span class="lang"><a href="../">PT</a><a class="on" href="../en/">EN</a><a href="../es/">ES</a></span>
+    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+    <a class="btn" href="https://inematds.github.io/7pa/en/">Agent Sheet</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <span class="chip">🔓 The secret revealed</span>
+      <h1>The 7 principles aren't new. <span class="amb">You already know them.</span></h1>
+      <p class="lead">A report, an analysis, and an infographic on "AI agent management." It sounds like a brand-new discipline. But once you see what these texts really are, everything gets simpler — and far easier to put into practice.</p>
+      <div class="cta">
+        <a class="btn" href="#camadas">Reveal it</a>
+        <a class="btn ghost" href="https://inematds.github.io/7pa/guia/en/">See the 7 principles</a>
+      </div>
+    </div>
+    <figure><img src="../assets/hero.jpg" alt="The secret of the 7 principles of AI agent management"></figure>
+  </div>
+</header>
+
+<section id="camadas"><div class="wrap">
+  <span class="rev">REVELATION 1</span>
+  <h2>You didn't get 3 texts. You got 3 layers of the same material.</h2>
+  <p class="sub">Read them again in order and notice the movement: each text peels back the one before it.</p>
+  <div class="flow"><span>Narrative</span><span class="arr">→</span><span>Filter</span><span class="arr">→</span><span>Method</span></div>
+  <div class="grid g3">
+    <div class="card"><span class="tag">Layer 1 · the report</span><h3>📣 The narrative</h3><p>Tone of "a new logic of work" and "competitive advantage." It's the pitch that sells the idea: big, inspiring, and vague the moment you try to apply it.</p></div>
+    <div class="card"><span class="tag">Layer 2 · the analysis</span><h3>🔍 The filter</h3><p>Separates the institutional, promotional layer from what's technically real — and admits it: this isn't any company's discovery, it's a consolidation of practices that already exist.</p></div>
+    <div class="card"><span class="tag">Layer 3 · the 7 principles</span><h3>🧭 The method</h3><p>Distills what's left into 7 teachable items and a circular infographic. This is the part you can actually use tomorrow.</p></div>
+  </div>
+  <div class="note"><b>The hidden lesson:</b> every report about "the new era of AI" deserves this same treatment. Don't ask "is this revolutionary?" — ask "what's left after the filter?"</div>
+  <h3 style="margin:34px 0 14px;font-size:1.1rem">How to filter any AI report in 1 minute</h3>
+  <ul class="chk">
+    <li><b>Who benefits if I believe this?</b> A platform, a consultancy, a vendor? That doesn't make it false, but it explains the tone.</li>
+    <li><b>Strip the adjectives — what's left?</b> "Revolutionary," "new era," "unprecedented" aren't information.</li>
+    <li><b>Is this exclusive, or a common practice with a new name?</b> Almost always the second.</li>
+    <li><b>Is there evidence of real use, or just a demo?</b> A working demo isn't a working production system.</li>
+  </ul>
+</div></section>
+
+<section id="gente"><div class="wrap">
+  <span class="rev">REVELATION 2</span>
+  <h2>It's people management, with a different name.</h2>
+  <p class="sub">Swap the word "agent" for "new hire" and read the 7 principles again. None of them will sound strange to anyone who has ever led a team.</p>
+  <div class="tblw"><table class="tbl">
+    <tr><th>Principle</th><th>In people management, this is called…</th><th>What you already do</th></tr>
+    <tr><td>1 · Intent</td><td><b>Job description</b> and objective</td><td>Explaining why the role exists and what's expected</td></tr>
+    <tr><td>2 · Context</td><td><b>Onboarding</b> and the handbook</td><td>What you teach on day one, and what you save for later</td></tr>
+    <tr><td>3 · Data</td><td><b>The official system</b></td><td>"What counts is what's in the system, not what's on paper"</td></tr>
+    <tr><td>4 · Success criteria</td><td><b>Goals and KPIs</b></td><td>Agreeing on what a job well done looks like</td></tr>
+    <tr><td>5 · Autonomy with limits</td><td><b>Authority level</b> and probation period</td><td>"Up to R$ 500 you decide; above that, talk to me"</td></tr>
+    <tr><td>6 · Observation</td><td><b>Reporting</b> and follow-up</td><td>Asking for the daily or weekly wrap-up</td></tr>
+    <tr><td>7 · Supervision</td><td><b>1:1 meeting</b> and review</td><td>Reviewing, correcting, promoting (or not)</td></tr>
+  </table></div>
+  <div class="note"><b>What this means for you:</b> if you've ever managed people, you already know most of what it takes to manage agents. The difference is that an agent doesn't "pick up on" what you forgot to say. What an employee would infer, the agent needs spelled out in writing.</div>
+</div></section>
+
+<section id="codigo"><div class="wrap">
+  <span class="rev">REVELATION 3</span>
+  <h2>Anyone who codes with AI agents already lives this every day.</h2>
+  <p class="sub">The 7 principles describe, almost point for point, how people already work today with coding agents like Claude Code and Codex. The report translated into management language a practice developers already use.</p>
+  <div class="tblw"><table class="tbl">
+    <tr><th>Principle</th><th>With a coding agent</th><th>The lesson that applies to everyone</th></tr>
+    <tr><td>1 · Intent</td><td>The request + <b>plan mode</b>: the agent proposes the path before touching anything</td><td>Agree on the goal before execution</td></tr>
+    <tr><td>2 · Context</td><td>Project instruction files (<code>CLAUDE.md</code>, <code>AGENTS.md</code>) and memory. This discipline has a name: <b>context engineering</b></td><td>A short document with the house rules beats a thousand messages</td></tr>
+    <tr><td>3 · Data</td><td>The repository is the <b>source of truth</b>: the agent reads the file before claiming anything about it</td><td>"Check the source, not your memory"</td></tr>
+    <tr><td>4 · Criteria</td><td><b>Tests and builds</b>: it's only "done" when verification passes, not when the agent says it's finished</td><td>Done is what's proven, not what's declared</td></tr>
+    <tr><td>5 · Autonomy</td><td><b>Permission modes</b>: plan only, ask before every action, accept edits on its own, or allow everything</td><td>It's the same N0–N4 ladder, just with a switch</td></tr>
+    <tr><td>6 · Observation</td><td>Session history, logs, and a <b>failure log</b> (one line per error: what broke and the smallest fix)</td><td>A logged mistake becomes a rule; a forgotten one repeats</td></tr>
+    <tr><td>7 · Supervision</td><td><b>Code review</b>, approval before publishing, hooks that block dangerous actions</td><td>The human approves whatever is irreversible</td></tr>
+  </table></div>
+  <div class="note"><b>Why this is good news for you:</b> this isn't stage theory. It's a method that already works every day in production, in the hands of thousands of people, and is now reaching other fields. You're not testing a gamble; you're copying what already works.</div>
+</div></section>
+
+<section id="gargalo"><div class="wrap">
+  <span class="rev">REVELATION 4</span>
+  <h2>The bottleneck was never the AI. It's clarity.</h2>
+  <p class="sub">The 7 questions are the same ones a good manager always asked. The difference is that, with a person, a lack of clarity costs you slowly. With an agent, it costs you instantly, and at scale.</p>
+  <p class="big">The agent doesn't fail because it's dumb. <span class="amb">It fails because the delegation was sloppy.</span></p>
+  <div class="grid g3" style="margin-top:30px">
+    <div class="card"><h3>No intent</h3><p>It does the wrong task, very efficiently.</p></div>
+    <div class="card"><h3>No source of truth</h3><p>It picks which information to trust on its own, and picks badly.</p></div>
+    <div class="card"><h3>No criteria</h3><p>It says "done," and you find out later it wasn't.</p></div>
+  </div>
+</div></section>
+
+<section id="ciclo"><div class="wrap">
+  <span class="rev">REVELATION 5</span>
+  <h2>The design is a circle, and that's the message.</h2>
+  <p class="sub">The infographic arranges the 7 principles around a center, not on a ladder. It's not a checklist you fill out once and forget: supervision (7) feeds back into intent (1). Every observed mistake becomes a new rule; every mistake-free week becomes one more step of autonomy.</p>
+  <div class="flow"><span>Intent</span><span class="arr">→</span><span>Context</span><span class="arr">→</span><span>Data</span><span class="arr">→</span><span>Criteria</span><span class="arr">→</span><span>Autonomy</span><span class="arr">→</span><span>Observation</span><span class="arr">→</span><span>Supervision</span><span class="arr">↺ back to Intent</span></div>
+</div></section>
+
+<section class="final" style="border-bottom:none"><div class="wrap">
+  <span class="chip">Now that you know</span>
+  <p class="big" style="margin-top:.6em">Stop studying the theory. <span class="amb">Answer the 7 questions</span> and delegate your first task today.</p>
+  <div class="cta">
+    <a class="btn" href="https://inematds.github.io/7pa/en/">🧭 Build my Agent Sheet</a>
+    <a class="btn ghost" href="https://inematds.github.io/7pa/guia/en/">The 7 principles, explained</a>
+  </div>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <div class="pill">Part of the 7PA project</div><div class="pill">PT · EN · ES</div>
+    <p style="margin-top:18px">The Secret of the 7 Principles ·
+      <a href="https://github.com/inematds/7pa-segredo">github.com/inematds/7pa-segredo</a> ·
+      <a href="https://inema.club">INEMA.CLUB</a></p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var KEY='7pa-theme';
+    var b=document.body, t=document.getElementById('themeToggle');
+    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
+    t.addEventListener('click',function(){
+      var light=b.classList.toggle('light');
+      t.textContent=light?'☀️':'🌙';
+      try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+    });
+  })();
+</script>
+</body>
+</html>
