@@ -1,4 +1,4 @@
-﻿# ðŸ”“ O Segredo dos 7 PrincÃ­pios
+# ðŸ”“ O Segredo dos 7 PrincÃ­pios
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,13 +6,13 @@
 </div>
 
 
-[![O Segredo dos 7 PrincÃ­pios](capa/capa.png)](https://inematds.github.io/7pa-segredo/)
+[![O Segredo dos 7 PrincÃ­pios](capa/capa.png)](https://linnoff88-dev.github.io/
 
 > Os 7 princÃ­pios da gestÃ£o de agentes de IA nÃ£o sÃ£o novos. **VocÃª jÃ¡ os conhece.**
 
-**PÃ¡gina:** [PortuguÃªs](https://inematds.github.io/7pa-segredo/) Â· [English](https://inematds.github.io/7pa-segredo/en/) Â· [EspaÃ±ol](https://inematds.github.io/7pa-segredo/es/)
+**PÃ¡gina:** [PortuguÃªs](https://linnoff88-dev.github.io/ Â· [English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
 
-Companheiro do projeto **[7PA â€” Ficha do Agente](https://github.com/inematds/7pa)** ([ferramenta](https://inematds.github.io/7pa/) Â· [guia](https://inematds.github.io/7pa/guia/)).
+Companheiro do projeto **[7PA â€” Ficha do Agente](https://github.com/linnoff88-dev/7pa)** ([ferramenta](https://linnoff88-dev.github.io/ Â· [guia](https://linnoff88-dev.github.io/
 
 ## As 5 revelaÃ§Ãµes
 
@@ -22,11 +22,11 @@ Companheiro do projeto **[7PA â€” Ficha do Agente](https://github.com/inema
 4. **O gargalo Ã© clareza, nÃ£o IA.** O agente nÃ£o erra por ser burro; erra porque a delegaÃ§Ã£o foi mal feita.
 5. **O desenho Ã© um cÃ­rculo.** A supervisÃ£o realimenta a intenÃ§Ã£o: cada erro vira regra, cada semana limpa vira autonomia.
 
-**Agora aplique:** responda as 7 perguntas na **[Ficha do Agente](https://inematds.github.io/7pa/)**.
+**Agora aplique:** responda as 7 perguntas na **[Ficha do Agente](https://linnoff88-dev.github.io/
 
 ---
 
-[INEMA.CLUB](https://inema.club) Â· [INEMA.PRO](https://inema.pro)
+[ARCKHÉ AI](https://ARCKHÉ AI) Â· [ARCKHÉ.PRO](https://ARCKHÉ.pro)
 
 ---
 
