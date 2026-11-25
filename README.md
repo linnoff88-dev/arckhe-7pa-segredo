@@ -1,4 +1,4 @@
-# ðŸ”“ O Segredo dos 7 PrincÃ­pios
+# ê°Å¸ââ O Segredo dos 7 PrincêÂ­pios
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,27 +6,27 @@
 </div>
 
 
-[![O Segredo dos 7 PrincÃ­pios](capa/capa.png)](https://linnoff88-dev.github.io/
+[![O Segredo dos 7 PrincêÂ­pios](capa/capa.png)](https://linnoff88-dev.github.io/
 
-> Os 7 princÃ­pios da gestÃ£o de agentes de IA nÃ£o sÃ£o novos. **VocÃª jÃ¡ os conhece.**
+> Os 7 princêÂ­pios da gestêÂ£o de agentes de IA nêÂ£o sêÂ£o novos. **VocêÂª jêÂ¡ os conhece.**
 
-**PÃ¡gina:** [PortuguÃªs](https://linnoff88-dev.github.io/ Â· [English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
+**PêÂ¡gina:** [PortuguêÂªs](https://linnoff88-dev.github.io/ êÂ· [English](https://linnoff88-dev.github.io/ êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/
 
-Companheiro do projeto **[7PA â€” Ficha do Agente](https://github.com/linnoff88-dev/7pa)** ([ferramenta](https://linnoff88-dev.github.io/ Â· [guia](https://linnoff88-dev.github.io/
+Companheiro do projeto **[7PA ê¢â¬â Ficha do Agente](https://github.com/linnoff88-dev/7pa)** ([ferramenta](https://linnoff88-dev.github.io/ êÂ· [guia](https://linnoff88-dev.github.io/
 
-## As 5 revelaÃ§Ãµes
+## As 5 revelaêÂ§êÂµes
 
-1. **3 camadas do mesmo material.** O relatÃ³rio Ã© a *narrativa* (vende a ideia), a anÃ¡lise Ã© o *filtro* (tira o promocional), os 7 princÃ­pios sÃ£o o *mÃ©todo* (o que dÃ¡ pra usar). Todo relatÃ³rio sobre "a nova era da IA" merece esse filtro.
-2. **Ã‰ gestÃ£o de gente com outro nome.** IntenÃ§Ã£o = descriÃ§Ã£o do cargo Â· Contexto = onboarding Â· Dados = sistema oficial Â· CritÃ©rio = metas Â· Autonomia = alÃ§ada Â· ObservaÃ§Ã£o = relatÃ³rio Â· SupervisÃ£o = reuniÃ£o 1:1.
-3. **Quem programa com agentes jÃ¡ vive isso.** Modo plano, `CLAUDE.md`/`AGENTS.md`, repositÃ³rio como fonte da verdade, testes antes do "pronto", modos de permissÃ£o (a escada N0â€“N4 com botÃ£o), registro de falhas, revisÃ£o antes de publicar.
-4. **O gargalo Ã© clareza, nÃ£o IA.** O agente nÃ£o erra por ser burro; erra porque a delegaÃ§Ã£o foi mal feita.
-5. **O desenho Ã© um cÃ­rculo.** A supervisÃ£o realimenta a intenÃ§Ã£o: cada erro vira regra, cada semana limpa vira autonomia.
+1. **3 camadas do mesmo material.** O relatêÂ³rio êÂ© a *narrativa* (vende a ideia), a anêÂ¡lise êÂ© o *filtro* (tira o promocional), os 7 princêÂ­pios sêÂ£o o *mêÂ©todo* (o que dêÂ¡ pra usar). Todo relatêÂ³rio sobre "a nova era da IA" merece esse filtro.
+2. **êâ° gestêÂ£o de gente com outro nome.** IntenêÂ§êÂ£o = descriêÂ§êÂ£o do cargo êÂ· Contexto = onboarding êÂ· Dados = sistema oficial êÂ· CritêÂ©rio = metas êÂ· Autonomia = alêÂ§ada êÂ· ObservaêÂ§êÂ£o = relatêÂ³rio êÂ· SupervisêÂ£o = reuniêÂ£o 1:1.
+3. **Quem programa com agentes jêÂ¡ vive isso.** Modo plano, `CLAUDE.md`/`AGENTS.md`, repositêÂ³rio como fonte da verdade, testes antes do "pronto", modos de permissêÂ£o (a escada N0ê¢â¬âN4 com botêÂ£o), registro de falhas, revisêÂ£o antes de publicar.
+4. **O gargalo êÂ© clareza, nêÂ£o IA.** O agente nêÂ£o erra por ser burro; erra porque a delegaêÂ§êÂ£o foi mal feita.
+5. **O desenho êÂ© um cêÂ­rculo.** A supervisêÂ£o realimenta a intenêÂ§êÂ£o: cada erro vira regra, cada semana limpa vira autonomia.
 
 **Agora aplique:** responda as 7 perguntas na **[Ficha do Agente](https://linnoff88-dev.github.io/
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI) Â· [ARCKHÉ.PRO](https://ARCKHÉ.pro)
+[ARCKHê AI](https://ARCKHê AI) êÂ· [ARCKHê.PRO](https://ARCKHê.pro)
 
 ---
 
