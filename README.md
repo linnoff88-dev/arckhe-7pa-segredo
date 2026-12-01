@@ -20,4 +20,4 @@ Companheiro do projeto **[7PA — Ficha do Agente](https://github.com/linnoff88-
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa-segredo) · [ARCKHÉ AI.PRO](https://linnoff88-dev.github.io/arckhe-7pa-segredo)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa-segredo) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa-segredo)
