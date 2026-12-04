@@ -6,7 +6,7 @@
 
 **Página:** [Português](https://linnoff88-dev.github.io/arckhe-7pa-segredo/) · [English](https://linnoff88-dev.github.io/arckhe-7pa-segredo/en/) · [Español](https://linnoff88-dev.github.io/arckhe-7pa-segredo/es/)
 
-Companheiro do projeto **[7PA — Ficha do Agente](https://github.com/linnoff88-dev/7pa)** ([ferramenta](https://linnoff88-dev.github.io/arckhe-7pa-segredo/7pa/) · [guia](https://linnoff88-dev.github.io/arckhe-7pa-segredo/guia/)).
+Companheiro do projeto **[7PA — Ficha do Agente](https://github.com/linnoff88-dev/arckhe-7pa)** ([ferramenta](https://linnoff88-dev.github.io/arckhe-7pa-segredo/) · [guia](https://linnoff88-dev.github.io/arckhe-7pa-segredo/)).
 
 ## As 5 revelações
 
@@ -16,7 +16,7 @@ Companheiro do projeto **[7PA — Ficha do Agente](https://github.com/linnoff88-
 4. **O gargalo é clareza, não IA.** O agente não erra por ser burro; erra porque a delegação foi mal feita.
 5. **O desenho é um círculo.** A supervisão realimenta a intenção: cada erro vira regra, cada semana limpa vira autonomia.
 
-**Agora aplique:** responda as 7 perguntas na **[Ficha do Agente](https://linnoff88-dev.github.io/arckhe-7pa-segredo/7pa/)**.
+**Agora aplique:** responda as 7 perguntas na **[Ficha do Agente](https://linnoff88-dev.github.io/arckhe-7pa-segredo/)**.
 
 ---
 
